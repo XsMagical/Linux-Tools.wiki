@@ -20,7 +20,7 @@ GitHub: https://github.com/XsMagical/Linux-Tools
 
 ## 📄 Related Wiki Pages
 - **[Post-Setup Scripts](https://github.com/XsMagical/Linux-Tools/wiki/Post-Setup)** — Setup after a fresh Linux install.
-- **[Gaming Scripts](https://github.com/XsMagical/Linux-Tools/wiki/Gaming)** — Gaming stack automation.
+- **[Gaming Scripts](https://github.com/XsMagical/Linux-Tools/wiki/Gaming-Scripts)** — Gaming stack automation.
 - **[NVIDIA Driver Script](https://github.com/XsMagical/Linux-Tools/wiki/NVIDIA)** — Universal NVIDIA driver installation with Secure Boot support.
-- **[Update Scripts](https://github.com/XsMagical/Linux-Tools/wiki/Update)** — Safe update automation.
+- **[Update Scripts](https://github.com/XsMagical/Linux-Tools/wiki/Update-Scripts)** — Safe update automation.
 - **[Cleanup Scripts](https://github.com/XsMagical/Linux-Tools/wiki/Cleanup-Scripts)** — Safe cleanup automation.
