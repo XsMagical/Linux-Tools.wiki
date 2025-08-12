@@ -1,4 +1,4 @@
-Linux Tools — Wiki
+# Linux Tools — Wiki
 
 **Linux Tools** by Team Nocturnal is a collection of cross-distro automation scripts that make Linux setup, maintenance, and gaming faster, safer, and more consistent.
 
