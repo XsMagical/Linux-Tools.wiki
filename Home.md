@@ -23,4 +23,4 @@ GitHub: https://github.com/XsMagical/Linux-Tools
 - **[Gaming Scripts](https://github.com/XsMagical/Linux-Tools/wiki/Gaming)** — Gaming stack automation.
 - **[NVIDIA Driver Script](https://github.com/XsMagical/Linux-Tools/wiki/NVIDIA)** — Universal NVIDIA driver installation with Secure Boot support.
 - **[Update Scripts](https://github.com/XsMagical/Linux-Tools/wiki/Update)** — Safe update automation.
-- **[Cleanup Scripts](https://github.com/XsMagical/Linux-Tools/wiki/Cleanup)** — Safe cleanup automation.
+- **[Cleanup Scripts](https://github.com/XsMagical/Linux-Tools/wiki/Cleanup-Scripts)** — Safe cleanup automation.
