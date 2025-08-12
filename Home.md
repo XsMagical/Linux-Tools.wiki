@@ -19,8 +19,8 @@
 GitHub: https://github.com/XsMagical/Linux-Tools
 
 ## 📄 Related Wiki Pages
-- **[Post-Setup Scripts](./Post-Setup.md)** — Setup after a fresh Linux install.
-- **[Gaming Scripts](./Gaming.md)** — Gaming stack automation.
-- **[NVIDIA Driver Script](./NVIDIA.md)** — Universal NVIDIA driver installation with Secure Boot support.
-- **[Update Scripts](./Update.md)** — Safe update automation.
-- **[Cleanup Scripts](./Cleanup.md)** — Safe cleanup automation.
+- **[Post-Setup Scripts](https://github.com/XsMagical/Linux-Tools/wiki/Post-Setup)** — Setup after a fresh Linux install.
+- **[Gaming Scripts](https://github.com/XsMagical/Linux-Tools/wiki/Gaming)** — Gaming stack automation.
+- **[NVIDIA Driver Script](https://github.com/XsMagical/Linux-Tools/wiki/NVIDIA)** — Universal NVIDIA driver installation with Secure Boot support.
+- **[Update Scripts](https://github.com/XsMagical/Linux-Tools/wiki/Update)** — Safe update automation.
+- **[Cleanup Scripts](https://github.com/XsMagical/Linux-Tools/wiki/Cleanup)** — Safe cleanup automation.
