@@ -1,4 +1,4 @@
-# NVIDIA Driver Installation — Linux Tools
+# NVIDIA Driver Installation
 
 ## 📌 Overview
 The **Universal NVIDIA (Signed) Installer** is a cross-distro automation script designed to install and configure NVIDIA drivers with maximum compatibility and safety.  
