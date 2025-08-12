@@ -21,8 +21,6 @@ The **Gaming Scripts** in Linux Tools automate the setup of a complete gaming en
 - Removes Flatpak duplicates if a native version is installed.
 - Skips already installed packages for safe re-runs.
 
-> **Note:** The old `fedora_gaming_setup.sh` was retired to avoid duplication.
-
 ## 🔗 Location
 https://github.com/XsMagical/Linux-Tools/tree/main/scripts/gaming
 
