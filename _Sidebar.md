@@ -5,7 +5,7 @@ _Universal scripts by Team Nocturnal_
 - **Home:** [[Home]]
 - **Post-Setup:** [[Post-Setup-Scripts]]
 - **Gaming:** [[Gaming-Scripts]]
-- **NVIDIA Drivers:** [[NVIDIA‐Drivers]]
+- **NVIDIA Drivers:** [[NVIDIA]]
 - **Update:** [[Update-Scripts]]
 - **Cleanup:** [[Cleanup-Scripts]]
 - **Common:** [[Common-Includes]]
